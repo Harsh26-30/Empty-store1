@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="pi0.png">
+</head>
+<body style="background-color: bisque;user-select: none;">
+    
+     <div style="background: linear-gradient(135deg,rgb(87, 95, 249),white,rgb(244, 137, 137)); width: 99.9%;height: 98vh;display: flex ;align-items: center; justify-content: center;flex-direction: column;gap: 1px;border: 1px solid black;">
+       <img style="position:absolute; top: 0%;width: 30%;height: 30%;" src="pi0.png" alt="img">
+        <div id="d2" style=" border-radius: 10px; background:rgb(87, 95, 249);width:70%;height: 20%;font-size: clamp(1rem , 5vw , 5rem);display: flex; align-items: center; justify-content: flex-start;flex-direction: column;border: 1px solid black;overflow: hidden;">
+            <h4 id="h41" style="background-color: rgb(245, 59, 59);border-radius: 7px; border: 1px solid black;">Sign Up</h4>   
+            <div id="f1" style="width: 80%;height: 80%;background-color: rgb(247, 244, 161); display: none;flex-direction: column;">
+                <form style="margin-top: 12px; width: 100%;height: 100%;overflow-y: scroll;scrollbar-width: 2rem;" action=" " method="post">
+                    <fieldset style="border: 3px solid rgb(10, 10, 10);height: 80%;">
+                        <legend>Personal Detail:</legend>
+                        <label for="uName">Name:</label>
+                        <input id="uName" style="width: 65%;height: 8%;font-size: 1.5vw;" type="text" name="uName"><br>
+                        <label for="uEmail">Email:</label>
+                        <input id="uEmail" style="width: 65%;height: 8%;font-size: 1.5vw;" type="text" name="uEmail"><br>
+                        <label for="uPhone_no">Phone No:</label>
+                        <input id="uPhone_no" style="width: 48%;height: 8%;font-size: 1.5vw;" type="number" name="uPhone_no"><br>
+                        <label for="uDOB">D.O.B.</label>
+                        <input id="uDOB" style="width: 65%;height: 8%;font-size: 1.5vw;" type="date" name="uDOB"><br>
+                    </fieldset>
+                    <fieldset style="border: 3px solid black;height: 80%;">
+                        <legend>Address:</legend>
+                        <label for="uPincode">Pin-Code:</label>
+                        <input id="uPincode" style="width: 50%;height: 8%;font-size: 1.5vw;" type="number" name="uPincode"><br>
+                        <label for="uState">State:</label>
+                        <input id="uState" style="width: 65%;height: 8%;font-size: 1.5vw;" type="text" name="uState"><br>
+                        <label for="uCity">City:</label>
+                        <input id="uCity" style="width: 65%;height: 8%;font-size: 1.5vw;" type="text" name="uCity"><br>
+                        <label for="uLand-Mark">Land-Mark:</label>
+                        <input id="uLand-Mark" style="width: 40%;height: 8%;font-size: 1.5vw;" type="text" name="uLand-Mark"><br>
+                        <label for="uAddress">Address:</label>
+                        <input id="uAddress" style="width: 90%;height: 8%;font-size: 1.5vw;" type="text" name="uAddress">
+                    </fieldset>
+                    <fieldset style="border: 3px solid black; height: 30%;">
+                        <legend>Create-Passwoard:</legend>
+                        <label for="uPassword">Passwoard:</label>
+                        <input id="uPassword"  style="width: 90%;height: 10%;font-size: 1.5vw;" type="password" name="uPassword">
+                        <p style="font-size: 3vw;"><small>Note:you have to create Passwoard</small></p>
+                    </fieldset>
+                    
+                </form>
+            </div>
+            <center><button id="b1" style="background-color: orangered;width: 15vw;height: 6vw;border-radius: 50px;font-size: 2vw;">Sign Up</button></center>
+        </div>
+        <div id="d3" style="border-radius: 10px; background: rgb(245, 59, 59);width:70%;height: 20%;font-size: clamp(1rem , 5vw , 5rem);display: flex; align-items: center; justify-content: flex-start;flex-direction: column;border: 1px solid black;">
+            <h4 id="h42" style="background-color: rgb(87, 95, 249);border-radius: 7px; border: 1px solid black;">Login Now</h4> 
+            <div id="f2" style="width: 80%;height: 70%;background-color: rgb(247, 244, 161);display: none;">
+                <form style="margin-top: 12px; width: 100%;height: 100%;overflow-y: scroll;scrollbar-width: 2rem;">
+                    <fieldset style="border: 3px solid rgb(10, 10, 10);height: 80%;">
+                        <legend>Login:</legend>
+                        <label for="i11">Email:</label>
+                        <input id="i11" style="width: 65%;height: 8%;font-size: 1.5vw;" type="text"><br>
+                        <label for="i12">Phone No:</label>
+                        <input id="i12" style="width: 48%;height: 8%;font-size: 1.5vw;" type="number"><br>
+                        <label for="i13">PassWord</label>
+                        <input id="i13" style="width: 48%;height: 8%;font-size: 1.5vw;" type="password"><br>
+                        </fieldset>
+                    <center><button style="background-color: orangered;width: 15vw;height: 6vw;border-radius: 50px;font-size: 2vw;">Login</button></center>
+                </form>
+            </div>
+        </div>
+        </div>
+     </div>
+     <script>
+        const i1 = document.getElementById("i1")
+        const b1 = document.getElementById("b1")
+
+        const h41 = document.getElementById("h41")
+        const f1 = document.getElementById("f1")
+        const d2 = document.getElementById("d2")
+        const img = document.querySelector("img")
+        const h42 = document.getElementById("h42")
+        const f2 = document.getElementById("f2")
+        const d3 = document.getElementById("d3")
+
+        h41.addEventListener("click",function(){
+            f1.style.display="flex"
+            d2.style.height="70%"
+            img.style.display="none"
+            f2.style.display="none"
+            d3.style.height="20%"
+            img.style.display="none"
+        })
+            h41.addEventListener("dblclick",function(){
+            f1.style.display="none"
+            d2.style.height="20%"
+            img.style.display="initial"
+        })
+
+        h42.addEventListener("click",function(){
+            f2.style.display="flex"
+            d3.style.height="70%"
+            img.style.display="none"
+            f1.style.display="none"
+            d2.style.height="20%"
+            img.style.display="none"
+        })
+        h42.addEventListener("dblclick",function(){
+            f2.style.display="none"
+            d3.style.height="20%"
+            img.style.display="initial"
+        })
+
+        b1.addEventListener("click",function(dets){
+            dets.preventDefault()
+            let v = i1.value;
+            console.log(v);
+            
+        })
+
+     </script>
+</body>
+</html>
